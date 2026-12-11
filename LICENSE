@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Alin-Gabriel Drăghici
+Copyright (c) 2026 guky667, Gemini & Claude
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,10 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Parts of the recipe follow the MOD plugin playbook
+(https://github.com/Kiwooky/MOD-plugin-playbook, MIT) and MOD's plugin
+cookbook (https://github.com/mod-audio/mod-plugin-cookbook, MIT,
+Copyright (c) 2026 MOD Audio Limited).
