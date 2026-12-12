@@ -11,7 +11,7 @@ A low-latency mono pitch shifter for MOD devices, with STEP/FLOAT tuning and mom
 - **Light on CPU:** native LV2 (time-domain TD-PSOLA shifter), and the curve display is drawn in the browser, not on the unit
 - **Six factory presets** and a PDF manual built in
 
-Version **2.22**. Builds for the MOD Dwarf, Duo and Duo X.
+Version **2.27**. Builds for the MOD Dwarf, Duo and Duo X.
 
 ## Files
 
@@ -19,7 +19,7 @@ Version **2.22**. Builds for the MOD Dwarf, Duo and Duo X.
 | --- | --- |
 | [`ricochet3k.mk`](ricochet3k.mk) | The complete plugin as one build recipe for MOD's online builder: DSP code, TTL files, pedal face, presets and manual |
 | [`docs/RicocheT3K-manual.pdf`](docs/RicocheT3K-manual.pdf) | The manual (also opens from "See documentation" in the plugin info) |
-| [`docs/glide-curve.html`](docs/glide-curve.html) | Interactive guide to the Curve knob: drag Curve, Rise, Fall and Pitch, compare with a linear glide, and hear a test tone |
+| [`index.html`](index.html) | Interactive guide to the Curve knob: drag Curve, Rise, Fall and Pitch, compare with a linear glide, and hear a test tone. [Open it live](https://guky667.github.io/RicocheT3K/) |
 | [`images/`](images) | Pedal face and photos of the suggested Dwarf mapping |
 
 ## Install
@@ -41,8 +41,8 @@ After updating to a newer version, remove the plugin from your pedalboard and ad
 | **Glide** | Rise | 0–1000 ms | Glide time while a footswitch is held |
 | | Curve | −100 to +100% | Glide shape: negative starts slow, positive starts fast |
 | | Fall | 0–1000 ms | Glide time back after release |
-| **Switches** | STEP / FLOAT | rocker | STEP rounds to whole semitones (glides hop). FLOAT allows 0.1 st steps and smooth slides |
-| | GLIDE / ACTIVE | rocker | ACTIVE is always shifted. GLIDE shifts only while Up or Down is held |
+| **Switches** | Step / Float | toggle | STEP rounds to whole semitones (glides hop). FLOAT allows 0.1 st steps and smooth slides |
+| | Glide / Active | toggle | ACTIVE is always shifted. GLIDE shifts only while Up or Down is held |
 | | Up / Down | footswitches | Momentary glide up or down (needs GLIDE) |
 
 The manual explains each control in detail, along with the glide curve shapes and tips for the Dwarf.
@@ -72,7 +72,52 @@ Presets don't change Mix or the glide footswitches. The glide presets need Up an
 
 ## Interactive glide curve guide
 
-https://guky667.github.io/RicocheT3K/
+Try it in your browser: **https://guky667.github.io/RicocheT3K/**
+
+Drag Curve, Rise, Fall and Pitch to see how a glide travels between pitches, compare it with a linear glide, and play a test tone that follows the same shape. The page is [`index.html`](index.html), served by GitHub Pages.
+
+## Changelog
+
+**2.27**
+- Performance update: the splice search uses about half the CPU on average, and the heaviest blocks are 2 to 3.5x lighter, which helps most at 64-frame buffer sizes.
+- The sound is unchanged: the splice points are identical to 2.26.
+- Manual: version 2.27, plus a "CPU and latency" note.
+
+**2.26**
+- Glide controls (Rise, Curve, Fall) and the Up/Down footswitches dim when the Glide toggle is set to Active. The 2.25 dimming never showed in mod-ui.
+- The Up/Down LEDs light only in Glide mode.
+
+**2.24**
+- The plugin settings (mapping) panel uses the page colours for its groups: Shift is red, Glide is yellow, Switches are grey.
+- Face: STEP/FLOAT labels are red. GLIDE/ACTIVE shows red for Active and yellow for Glide. The Up/Down footswitches and their LEDs are yellow.
+
+**2.23**
+- In STEP mode the face shows Pitch as a whole number.
+- Control groups are colour-coded to match the Dwarf pages: Shift is red, Glide is yellow, Switches are grey.
+- Manual: consistent naming for the toggles, and colour-coded groups.
+
+**2.22**
+- Rocker switch art now matches the active setting.
+
+**2.21**
+- Taller face so labels never touch the separators. Footswitches are now labelled Up and Down.
+- Manual: added a suggested Dwarf mapping section.
+
+**2.20**
+- New layout in three groups: Shift (Pitch, Tone, Mix, Buffer), Glide (Rise, Curve, Fall) and Switches (STEP, GLIDE, Up, Down). The same order is used on the face and in the Dwarf's settings.
+- STEP/FLOAT and GLIDE/ACTIVE are now rocker switches.
+
+**2.19**
+- Plugin ID changed to `urn:guky667:ricochet3k`. MOD treats it as a new plugin, so re-add it to pedalboards. Presets saved on earlier versions don't carry over.
+- Credits updated.
+
+**2.18**
+- Six factory presets and a built-in PDF manual.
+
+**2.16–2.17**
+- Glide curve window on the pedal face.
+
+The sound is unchanged since 2.15. Version 2.27 made the engine faster without changing its output.
 
 ## Credits
 
