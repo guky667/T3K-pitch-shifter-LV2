@@ -12,7 +12,7 @@ A low-latency mono pitch shifter for MOD devices, with two blendable pitches, ST
 - **Light on CPU:** native LV2 (time-domain TD-PSOLA shifter). A pitch at 0 st or faded out by Mix costs nothing, and the curve display is drawn in the browser, not on the unit
 - **Six factory presets** and a PDF manual built in
 
-Version **2.29**. Builds for the MOD Dwarf, Duo and Duo X.
+Version **4.0**. Builds for the MOD Dwarf, Duo and Duo X.
 
 ## Files
 
@@ -70,7 +70,7 @@ Drag Curve, Rise, Fall and Pitch to see how a glide travels between pitches, com
 
 ## Changelog
 
-**2.29**
+**4.0** (follows 2.28; the version skips 3 because LV2 treats odd minor versions as development releases)
 - Two pitches: the controls are now Pitch 1, Mix and Pitch 2. Mix blends Pitch 1 into Pitch 2, and there is no separate dry level (set a pitch to 0 st for your own pitch). One copy of your original signal still sits above Tone.
 - Glide mode: always shifted by Pitch 1; Up/Down glide from there by ±Pitch 2 (clamped to ±24 st). Mix is ignored in Glide mode.
 - STEP applies to both pitches.
@@ -79,6 +79,7 @@ Drag Curve, Rise, Fall and Pitch to see how a glide travels between pitches, com
 - New face: rows Pitch 1/Mix/Pitch 2, Rise/Curve/Fall, then STEP, GLIDE, Tone and Buffer; the footswitches sit under the curve window. In Glide mode the Pitch 2 label turns yellow and Mix dims.
 - Buffer defaults to 24 ms. New factory presets replace the old six.
 - Port layout changed (new pitch2 port, Mix now blends the two pitches): re-add the plugin to pedalboards, and old saved settings won't carry over.
+- Taller face (320x580) so the footswitch labels have room.
 - Manual: rewritten for the new controls; the suggested Dwarf mapping section is gone for now.
 
 **2.28**
@@ -124,7 +125,7 @@ Drag Curve, Rise, Fall and Pitch to see how a glide travels between pitches, com
 **2.16–2.17**
 - Glide curve window on the pedal face.
 
-The shifting engine's sound is unchanged since 2.15. Version 2.27 made it faster without changing its output, and 2.29 added the second pitch around the same engine.
+The shifting engine's sound is unchanged since 2.15. Version 2.27 made it faster without changing its output, and 4.0 added the second pitch around the same engine.
 
 ## Credits
 
