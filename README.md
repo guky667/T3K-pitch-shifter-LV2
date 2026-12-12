@@ -74,31 +74,6 @@ Presets don't change Mix or the glide footswitches. The glide presets need Up an
 
 GitHub shows HTML files as source code. To use [`docs/glide-curve.html`](docs/glide-curve.html) in a browser, either download it and open it locally, or turn on GitHub Pages for this repository (Settings → Pages → deploy from the main branch). It will then be at `https://<your-user>.github.io/<repo>/docs/glide-curve.html`.
 
-## Changelog
-
-**2.22**
-- Rocker switch art now matches the active setting.
-
-**2.21**
-- Taller face so labels never touch the separators. Footswitches are now labelled Up and Down.
-- Manual: added a suggested Dwarf mapping section.
-
-**2.20**
-- New layout in three groups: Shift (Pitch, Tone, Mix, Buffer), Glide (Rise, Curve, Fall) and Switches (STEP, GLIDE, Up, Down). The same order is used on the face and in the Dwarf's settings.
-- STEP/FLOAT and GLIDE/ACTIVE are now rocker switches.
-
-**2.19**
-- Plugin ID changed to `urn:guky667:ricochet3k`. MOD treats it as a new plugin, so re-add it to pedalboards. Presets saved on earlier versions don't carry over.
-- Credits updated.
-
-**2.18**
-- Six factory presets and a built-in PDF manual.
-
-**2.16–2.17**
-- Glide curve window on the pedal face.
-
-The sound engine is unchanged since 2.15.
-
 ## Credits
 
 Made by **guky667**, with **Gemini** and **Claude**.
