@@ -1,0 +1,5 @@
+# Keep line endings as LF so the build recipe works after a Windows checkout
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.jpg binary
