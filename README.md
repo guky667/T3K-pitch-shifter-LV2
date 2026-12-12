@@ -72,7 +72,7 @@ Presets don't change Mix or the glide footswitches. The glide presets need Up an
 
 ## Interactive glide curve guide
 
-GitHub shows HTML files as source code. To use [`docs/glide-curve.html`](docs/glide-curve.html) in a browser, either download it and open it locally, or turn on GitHub Pages for this repository (Settings → Pages → deploy from the main branch). It will then be at `https://<your-user>.github.io/<repo>/docs/glide-curve.html`.
+[GitHub shows HTML files as source code. To use [`docs/glide-curve.html`](docs/glide-curve.html) in a browser, either download it and open it locally, or turn on GitHub Pages for this repository (Settings → Pages → deploy from the main branch). It will then be at `https://<your-user>.github.io/<repo>/docs/glide-curve.html`.](https://guky667.github.io/RicocheT3K/)
 
 ## Credits
 
