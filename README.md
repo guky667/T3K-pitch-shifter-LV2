@@ -11,7 +11,7 @@ A low-latency mono pitch shifter for MOD devices, with STEP/FLOAT tuning and mom
 - **Light on CPU:** native LV2 (time-domain TD-PSOLA shifter), and the curve display is drawn in the browser, not on the unit
 - **Six factory presets** and a PDF manual built in
 
-Version **2.27**. Builds for the MOD Dwarf, Duo and Duo X.
+Version **2.28**. Builds for the MOD Dwarf, Duo and Duo X.
 
 ## Files
 
@@ -78,6 +78,10 @@ Drag Curve, Rise, Fall and Pitch to see how a glide travels between pitches, com
 
 ## Changelog
 
+**2.28**
+- Credits: the pitch-shifter engine is a port of the TONE3000 plugin's pitch shifter (MIT), and the glide is inspired by the DigiTech Ricochet. The TONE3000 copyright notice is now in the recipe, LICENSE and manual.
+- Manual: new "Origins" paragraph. No changes to the sound, face or presets.
+
 **2.27**
 - Performance update: the splice search uses about half the CPU on average, and the heaviest blocks are 2 to 3.5x lighter, which helps most at 64-frame buffer sizes.
 - The sound is unchanged: the splice points are identical to 2.26.
@@ -122,6 +126,11 @@ The sound is unchanged since 2.15. Version 2.27 made the engine faster without c
 ## Credits
 
 Made by **guky667**, with **Gemini** and **Claude**.
+
+- **Pitch-shifter engine:** a direct port of the pitch shifter in the [TONE3000 plugin](https://github.com/tone-3000/tone3000-plugin) (MIT, © 2026 TONE3000), optimised by Claude.
+- **Glide:** inspired by the DigiTech Ricochet. Ricochet + TONE3000 = **RicocheT3K**.
+
+RicocheT3K is an independent project, not affiliated with or endorsed by TONE3000 or DigiTech. TONE3000, DigiTech and Ricochet are trademarks of their respective owners.
 
 Built with the [MOD plugin playbook](https://github.com/Kiwooky/MOD-plugin-playbook) (MIT) and MOD's [plugin cookbook](https://github.com/mod-audio/mod-plugin-cookbook) (MIT, © 2026 MOD Audio Limited). The recipe fetches [DPF](https://github.com/DISTRHO/DPF) (ISC) at build time.
 
